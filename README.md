@@ -26,7 +26,7 @@ A Flask web app with an AI agent that answers questions and summarizes emails.
    ```
 2. Install the packages:
    ```
-   pip install -r requirements.txt
+   pip install -r requirement.txt
    ```
 3. Create a `.env` file in the project folder and add your API key:
    ```
